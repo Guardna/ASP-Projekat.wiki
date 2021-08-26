@@ -1,0 +1,3 @@
+Welcome to the ASP-Projekat wiki!
+
+Sajt poput instagrama gde mozete deliti slike i komentarisati na iste.Mozete se registrovati,postaviti post,kokmentarisati i upravljati celokupnim sadrzaqjem sajta i upload fajla.Prilikom registracije automatski se dodeljuju dva osnovna use case svakom korisniku i mail se salju na adresu korisnika.Pritom postoji validacija za dodavanje i menjanje sadrzaja.Svaki pokusaj izvrsavanja slucajeva se belezi u log tabelu u koji ima samo admin uvid i moze da je pretrazuje po korisniku,nazivu use casa ili datumu.Za sve vrste pretraga postoji i paginacija.U folderu projekta se nalaze skripta za bazu i slika dijagrama baze.
